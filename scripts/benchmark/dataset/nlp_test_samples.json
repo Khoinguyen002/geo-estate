@@ -1,0 +1,172 @@
+[
+  {
+    "id": "NLP_01",
+    "case_title": "E2E-01: Tiền lóng đơn vị tiền tệ (\"Tỏi rưỡi\")",
+    "case_tag": "Tiền lóng (Slang)",
+    "raw_text": "Bán căn hộ chung cư 4 tỏi rưỡi 2 phòng ngủ 2WC diện tích 65m2 có sổ hồng.",
+    "ground_truth": {
+      "property_type": "APARTMENT",
+      "price": 4500000000,
+      "area": 65.0,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "legal_status": "SO_HONG",
+      "district": "TP.HCM",
+      "direction": null,
+      "landmark": null
+    }
+  },
+  {
+    "id": "NLP_02",
+    "case_title": "E2E-02: Dải khoảng phòng ngủ & WC (\"Từ 4 đến 6 PN, 4-5WC\")",
+    "case_tag": "Khoảng số phòng (Range)",
+    "raw_text": "Cần bán gấp nhà phố thiết kế từ 4 đến 6 phòng ngủ 4WC diện tích 95m2 giá 8.5 tỷ có sổ hồng riêng.",
+    "ground_truth": {
+      "property_type": "HOUSE",
+      "price": 8500000000,
+      "area": 95.0,
+      "bedrooms": 4,
+      "bathrooms": 4,
+      "legal_status": "SO_HONG",
+      "district": "TP.HCM",
+      "direction": null,
+      "landmark": null
+    }
+  },
+  {
+    "id": "NLP_03",
+    "case_title": "E2E-03: Tiện ích bán lẻ & chuỗi tiện lợi (Gần Circle K, WinMart)",
+    "case_tag": "Chuỗi tiện ích (Retail POI)",
+    "raw_text": "Chính chủ bán chung cư sát Circle K và WinMart Quận 7 diện tích 75m2 2PN 2WC giá 4.8 tỷ sổ hồng riêng.",
+    "ground_truth": {
+      "property_type": "APARTMENT",
+      "price": 4800000000,
+      "area": 75.0,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "legal_status": "SO_HONG",
+      "district": "Quận 7",
+      "direction": null,
+      "landmark": "Circle K, WinMart"
+    }
+  },
+  {
+    "id": "NLP_04",
+    "case_title": "E2E-04: Landmark y tế cụ thể (Bệnh viện Chợ Rẫy)",
+    "case_tag": "Địa danh (Landmark)",
+    "raw_text": "Bán nhà phố gần bệnh viện Chợ Rẫy Quận 5 diện tích 55m2 3 tầng 3 phòng ngủ 3wc giá 7.8 tỷ có sổ hồng.",
+    "ground_truth": {
+      "property_type": "HOUSE",
+      "price": 7800000000,
+      "area": 55.0,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "legal_status": "SO_HONG",
+      "district": "Quận 5",
+      "direction": null,
+      "landmark": "Bệnh viện Chợ Rẫy"
+    }
+  },
+  {
+    "id": "NLP_05",
+    "case_title": "E2E-05: Phủ định loại trừ (\"Không lấy chung cư mini, tránh tầng 4\")",
+    "case_tag": "Phủ định (Exclusion)",
+    "raw_text": "Bán nhà phố không lấy chung cư đường Lý Thường Kiệt Q10 diện tích 58m2 3 phòng ngủ 3 toilet giá 6 tỷ có sổ hồng.",
+    "ground_truth": {
+      "property_type": "HOUSE",
+      "price": 6000000000,
+      "area": 58.0,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "legal_status": "SO_HONG",
+      "district": "Quận 10",
+      "direction": null,
+      "landmark": "Đường Lý Thường Kiệt"
+    }
+  },
+  {
+    "id": "NLP_06",
+    "case_title": "E2E-06: Tuyển OR loại hình (\"Căn hộ hoặc chung cư dịch vụ\")",
+    "case_tag": "Tuyển OR đa loại hình",
+    "raw_text": "Cần bán căn hộ hoặc chung cư cao cấp 2PN ở Bình Thạnh diện tích 72m2 2WC giá 4 tỷ đang chờ sổ.",
+    "ground_truth": {
+      "property_type": "APARTMENT",
+      "price": 4000000000,
+      "area": 72.0,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "legal_status": "DANG_CHO_SO",
+      "district": "Bình Thạnh",
+      "direction": null,
+      "landmark": null
+    }
+  },
+  {
+    "id": "NLP_07",
+    "case_title": "E2E-07: Khoảng giá xấp xỉ & Hướng phong thủy (\"Khoảng 5-7 tỷ, Đông Nam\")",
+    "case_tag": "Khoảng giá & Phong thủy",
+    "raw_text": "Căn hộ hướng Đông Nam chung cư Sunrise City Quận 7 diện tích 105m2 3 phòng ngủ 2WC giá khoảng 6.5 tỷ sổ hồng riêng.",
+    "ground_truth": {
+      "property_type": "APARTMENT",
+      "price": 6500000000,
+      "area": 105.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "legal_status": "SO_HONG",
+      "district": "Quận 7",
+      "direction": "DONG_NAM",
+      "landmark": "Chung cư Sunrise City"
+    }
+  },
+  {
+    "id": "NLP_08",
+    "case_title": "E2E-08: Tên thương hiệu / Dự án (Masteri Thảo Điền Q2)",
+    "case_tag": "Tên dự án (Brand)",
+    "raw_text": "Căn hộ Masteri Thảo Điền Quận 2 view sông cực đẹp diện tích 75m2 2PN 2WC giá 4.6 tỷ hợp đồng mua bán.",
+    "ground_truth": {
+      "property_type": "APARTMENT",
+      "price": 4600000000,
+      "area": 75.0,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "legal_status": "HOP_DONG_MUA_BAN",
+      "district": "Quận 2",
+      "direction": null,
+      "landmark": "Masteri Thảo Điền, view sông"
+    }
+  },
+  {
+    "id": "NLP_09",
+    "case_title": "E2E-09: Nhà nát xây mới (Không có số phòng -> null)",
+    "case_tag": "Không phòng (No room)",
+    "raw_text": "Bán gấp nhà nát tiện xây mới đường Hoàng Sa Tân Bình diện tích 65m2 giá 5.8 tỷ sổ đỏ chính chủ.",
+    "ground_truth": {
+      "property_type": "HOUSE",
+      "price": 5800000000,
+      "area": 65.0,
+      "bedrooms": null,
+      "bathrooms": null,
+      "legal_status": "SO_DO",
+      "district": "Tân Bình",
+      "direction": null,
+      "landmark": "Đường Hoàng Sa"
+    }
+  },
+  {
+    "id": "NLP_10",
+    "case_title": "E2E-10: Đất nền phân lô (Không có số phòng -> null)",
+    "case_tag": "Đất nền (Suburban Land)",
+    "raw_text": "Bán đất nền KDC Sadeco Phước Kiển Nhà Bè diện tích 100m2 mặt tiền giá 5.5 tỷ sổ đỏ cá nhân.",
+    "ground_truth": {
+      "property_type": "LAND",
+      "price": 5500000000,
+      "area": 100.0,
+      "bedrooms": null,
+      "bathrooms": null,
+      "legal_status": "SO_DO",
+      "district": "Nhà Bè",
+      "direction": null,
+      "landmark": "KDC Sadeco Phước Kiển"
+    }
+  }
+]

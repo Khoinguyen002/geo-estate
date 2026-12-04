@@ -1,0 +1,269 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import 'leaflet/dist/leaflet.css';
+
+:root {
+  --color-primary: #007AFF;
+  --color-primary-hover: #0071E3;
+  --color-primary-active: #0055D4;
+  --color-primary-light: #E5F1FF;
+  --color-primary-tint: rgba(0, 122, 255, 0.1);
+  --color-primary-border: rgba(0, 122, 255, 0.25);
+  --color-canvas: #F5F5F7;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+html, body {
+  max-width: 100vw;
+  overflow-x: clip;
+  color: #1D1D1F;
+  background-color: #F5F5F7;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", -apple-system, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer utilities {
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes shake-auth {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-8px); }
+  40%, 80% { transform: translateX(8px); }
+}
+.animate-shake-auth {
+  animation: shake-auth 0.35s ease-in-out;
+}
+
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 0.75rem;
+  z-index: 10;
+}
+
+/* Marker hover & clickable animations (animate the inner wrapper, NOT the leaflet marker container) */
+.custom-picker-pin,
+.custom-listing-pin,
+.custom-poi-pin,
+.custom-cluster-badge {
+  background: transparent !important;
+  border: none !important;
+  cursor: pointer !important;
+}
+
+.custom-listing-pin:hover,
+.custom-poi-pin:hover,
+.custom-cluster-badge:hover {
+  z-index: 1000 !important;
+}
+
+.custom-listing-pin .pin-inner {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.35s cubic-bezier(0.25, 1, 0.5, 1), filter 0.35s ease-out;
+  transform-origin: bottom center;
+  will-change: transform;
+}
+
+.custom-listing-pin:hover .pin-inner {
+  transform: translateY(-3px) scale(1.08) !important;
+  filter: drop-shadow(0 6px 12px rgba(0, 122, 255, 0.35)) brightness(1.05) !important;
+}
+
+.custom-listing-pin:active .pin-inner {
+  transform: translateY(-1px) scale(0.98) !important;
+}
+
+.custom-poi-pin .poi-inner {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.35s cubic-bezier(0.25, 1, 0.5, 1), filter 0.35s ease-out;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.custom-poi-pin:hover .poi-inner {
+  transform: scale(1.15) !important;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.28)) brightness(1.08) !important;
+}
+
+.custom-poi-pin:active .poi-inner {
+  transform: scale(0.96) !important;
+}
+
+.custom-cluster-badge .cluster-inner {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.35s cubic-bezier(0.25, 1, 0.5, 1), filter 0.35s ease-out;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.custom-cluster-badge:hover .cluster-inner {
+  transform: scale(1.08) !important;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.25)) brightness(1.05) !important;
+}
+
+/* ── Modern Premium Leaflet Popup Styling ────────────────────────────────────── */
+.leaflet-popup-content-wrapper {
+  background: #ffffff !important;
+  border-radius: 1.25rem !important; /* 20px */
+  padding: 12px !important;
+  box-shadow: 0 16px 36px -6px rgba(0, 0, 0, 0.16), 0 4px 12px rgba(0, 0, 0, 0.06) !important;
+  border: 1px solid #e2e8f0 !important;
+  overflow: hidden !important;
+}
+
+.leaflet-popup-content {
+  margin: 0 !important;
+  line-height: 1.4 !important;
+  width: auto !important;
+}
+
+/* Hide the oversized awkward triangle tip so the popup floats cleanly above the pin */
+.leaflet-popup-tip-container {
+  display: none !important;
+}
+
+.leaflet-container a.leaflet-popup-close-button {
+  top: 16px !important;
+  right: 16px !important;
+  width: 22px !important;
+  height: 22px !important;
+  background: rgba(0, 0, 0, 0.5) !important;
+  backdrop-filter: blur(4px) !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: #ffffff !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2) !important;
+  z-index: 30 !important;
+  transition: all 0.15s ease !important;
+  padding: 0 !important;
+}
+
+.leaflet-container a.leaflet-popup-close-button:hover {
+  background: rgba(239, 68, 68, 0.9) !important;
+  color: #ffffff !important;
+  transform: scale(1.1) !important;
+}
+
+/* ==========================================================
+   Apple HIG Bottom Sheet & Dialog Keyframe Animations
+   Hardware-accelerated (translate3d) for buttery 60/120fps motion
+   ========================================================== */
+@keyframes appleSheetSlideUp {
+  0% {
+    transform: translate3d(0, 100%, 0);
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes appleSheetSlideDown {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(0, 100%, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes appleDialogPopIn {
+  0% {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes appleDialogPopOut {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+}
+
+@keyframes appleFadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes appleFadeOut {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@layer utilities {
+  .animate-sheet-enter {
+    animation: appleSheetSlideUp 400ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    will-change: transform, opacity;
+  }
+
+  .animate-sheet-exit {
+    animation: appleSheetSlideDown 280ms cubic-bezier(0.32, 0.72, 0, 1) both;
+    will-change: transform, opacity;
+  }
+
+  .animate-dialog-enter {
+    animation: appleDialogPopIn 380ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    will-change: transform, opacity;
+  }
+
+  .animate-dialog-exit {
+    animation: appleDialogPopOut 250ms cubic-bezier(0.32, 0.72, 0, 1) both;
+    will-change: transform, opacity;
+  }
+
+  .animate-backdrop-enter {
+    animation: appleFadeIn 320ms ease-out both;
+  }
+
+  .animate-backdrop-exit {
+    animation: appleFadeOut 250ms ease-in both;
+  }
+}
+
+
+

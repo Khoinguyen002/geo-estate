@@ -1,0 +1,20 @@
+{
+  "name": "@geo-estate/e2e",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test:e2e": "node scripts/preflight-healthcheck.mjs && playwright test",
+    "test:responsive": "node scripts/preflight-healthcheck.mjs && playwright test tests/07_responsive_viewports.spec.ts",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "preflight": "node scripts/preflight-healthcheck.mjs"
+  },
+  "dependencies": {
+    "@geo-estate/shared-types": "workspace:*",
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.13.9",
+    "dotenv": "^16.4.7",
+    "typescript": "^5.7.3"
+  }
+}

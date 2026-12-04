@@ -1,0 +1,88 @@
+[
+  {
+    "id": "SEARCH_01",
+    "query": "Tìm căn hộ hoặc chung cư, từ 4 - 6 pn khoảng 5 tỷ, khu vực Quận 7 gần Circle K",
+    "expected_type": "APARTMENT",
+    "min_price": 4000000000,
+    "max_price": 6000000000,
+    "min_bedrooms": 4,
+    "max_bedrooms": 6,
+    "district": "Quận 7",
+    "keywords": ["căn hộ", "chung cư", "circle k", "quận 7"]
+  },
+  {
+    "id": "SEARCH_02",
+    "query": "Nhà phố hoặc biệt thự sân vườn tại TP Thủ Đức khoảng 8 đến 16 tỷ",
+    "expected_type": "HOUSE",
+    "min_price": 7000000000,
+    "max_price": 17000000000,
+    "district": "Thủ Đức",
+    "keywords": ["nhà phố", "biệt thự", "thủ đức", "sân vườn"]
+  },
+  {
+    "id": "SEARCH_03",
+    "query": "Chung cư cao cấp 2PN view sông gần Landmark 81 Bình Thạnh dưới 6 tỷ",
+    "expected_type": "APARTMENT",
+    "max_price": 6000000000,
+    "bedrooms": 2,
+    "district": "Bình Thạnh",
+    "keywords": ["landmark 81", "view sông", "bình thạnh"]
+  },
+  {
+    "id": "SEARCH_04",
+    "query": "Nhà riêng hẻm xe hơi gần Crescent Mall Quận 7 tầm 5 đến 6 tỷ có sổ hồng",
+    "expected_type": "HOUSE",
+    "min_price": 4500000000,
+    "max_price": 6500000000,
+    "district": "Quận 7",
+    "keywords": ["hẻm xe hơi", "crescent mall", "sổ hồng", "quận 7"]
+  },
+  {
+    "id": "SEARCH_05",
+    "query": "Căn hộ chung cư 2PN gần ĐH Bách Khoa Quận 10 tầm giá 3 đến 4 tỷ",
+    "expected_type": "APARTMENT",
+    "min_price": 2800000000,
+    "max_price": 4500000000,
+    "bedrooms": 2,
+    "district": "Quận 10",
+    "keywords": ["căn hộ", "chung cư", "bách khoa", "quận 10"]
+  },
+  {
+    "id": "SEARCH_06",
+    "query": "Căn hộ Masteri Thảo Điền 2PN 2WC sát ga Metro số 1 Bến Thành Suối Tiên",
+    "expected_type": "APARTMENT",
+    "bedrooms": 2,
+    "district": "Quận 2",
+    "keywords": ["masteri", "thảo điền", "ga metro", "metro số 1"]
+  },
+  {
+    "id": "SEARCH_07",
+    "query": "Căn hộ chung cư hướng Đông Nam Quận 7 gần trường quốc tế SSIS và BV FV",
+    "expected_type": "APARTMENT",
+    "district": "Quận 7",
+    "keywords": ["đông nam", "ssis", "bệnh viện fv", "phú mỹ hưng"]
+  },
+  {
+    "id": "SEARCH_08",
+    "query": "Nhà phố không dính quy hoạch Tân Bình gần sân bay Tân Sơn Nhất tầm 6 tỷ",
+    "expected_type": "HOUSE",
+    "max_price": 6500000000,
+    "district": "Tân Bình",
+    "keywords": ["sân bay", "tân sơn nhất", "không quy hoạch"]
+  },
+  {
+    "id": "SEARCH_09",
+    "query": "Căn hộ 3 phòng ngủ gần chợ Bến Thành Quận 1 hoặc phố đi bộ Nguyễn Huệ",
+    "expected_type": "APARTMENT",
+    "bedrooms": 3,
+    "district": "Quận 1",
+    "keywords": ["bến thành", "nguyễn huệ", "quận 1"]
+  },
+  {
+    "id": "SEARCH_10",
+    "query": "Căn hộ cao cấp 2 đến 3 phòng ngủ khu đô thị Thủ Thiêm hoặc Rạch Chiếc",
+    "expected_type": "APARTMENT",
+    "district": "Thủ Đức",
+    "keywords": ["thủ thiêm", "rạch chiếc", "quận 2"]
+  }
+]

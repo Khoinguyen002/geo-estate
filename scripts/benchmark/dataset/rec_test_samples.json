@@ -1,0 +1,190 @@
+[
+  {
+    "scenario_id": "REC_01",
+    "description": "Người tìm kiếm căn hộ 2PN phân khúc 3-5 tỷ khu vực Thảo Điền, Bình Thạnh",
+    "history": [
+      { "listing_id": "c2799e89-eaf3-4bc3-b043-4199474e9bae", "action_type": "SAVE", "property_type": "APARTMENT", "price": 3650000000 },
+      { "listing_id": "38657044-1b2a-4205-bd51-b85011ae019f", "action_type": "VIEW", "property_type": "APARTMENT", "price": 5200000000 }
+    ],
+    "expected_criteria": {
+      "property_type": "APARTMENT",
+      "min_price": 2500000000,
+      "max_price": 6000000000
+    }
+  },
+  {
+    "scenario_id": "REC_02",
+    "description": "Người quan tâm nhà phố hẻm xe hơi, diện tích vừa phải 6-8 tỷ Tân Bình, Phú Nhuận, Q10",
+    "history": [
+      { "listing_id": "c3c0cfab-e3f3-4210-aa6f-3d705c6e7068", "action_type": "SAVE", "property_type": "HOUSE", "price": 7800000000 },
+      { "listing_id": "d2c095da-fe69-49c6-baa7-94f1dc101469", "action_type": "VIEW", "property_type": "HOUSE", "price": 6800000000 },
+      { "listing_id": "7a32d58f-e57b-4564-913b-aefdb047d681", "action_type": "CLICK", "property_type": "HOUSE", "price": 7500000000 }
+    ],
+    "expected_criteria": {
+      "property_type": "HOUSE",
+      "min_price": 5000000000,
+      "max_price": 9500000000
+    }
+  },
+  {
+    "scenario_id": "REC_03",
+    "description": "Nhà đầu tư phân khúc cao cấp / Biệt thự hạng sang",
+    "history": [
+      { "listing_id": "fea83e9c-cf72-4197-b11e-6ba394a8520f", "action_type": "SAVE", "property_type": "VILLA", "price": 45000000000 }
+    ],
+    "expected_criteria": {
+      "property_type": "VILLA",
+      "min_price": 25000000000,
+      "max_price": 70000000000
+    }
+  },
+  {
+    "scenario_id": "REC_04",
+    "description": "Người độc thân hoặc vợ chồng trẻ tìm studio / căn hộ mini dưới 3.5 tỷ",
+    "history": [
+      { "listing_id": "724bab75-da0f-4ce1-8cd0-3494dfd55ea8", "action_type": "SAVE", "property_type": "APARTMENT", "price": 2950000000 },
+      { "listing_id": "135becc0-e241-4ed6-a6b8-d7b61482347d", "action_type": "CLICK", "property_type": "APARTMENT", "price": 2250000000 }
+    ],
+    "expected_criteria": {
+      "property_type": "APARTMENT",
+      "min_price": 1800000000,
+      "max_price": 4000000000
+    }
+  },
+  {
+    "scenario_id": "REC_05",
+    "description": "Tìm nhà phố phân khúc bình dân 5-7 tỷ Gò Vấp, Tân Phú",
+    "history": [
+      { "listing_id": "4324a894-7c8b-454b-8d58-c8899f776f68", "action_type": "VIEW", "property_type": "HOUSE", "price": 6400000000 },
+      { "listing_id": "6c280a8b-4ab7-454a-a852-e9df843c9000", "action_type": "SAVE", "property_type": "HOUSE", "price": 6556113200 }
+    ],
+    "expected_criteria": {
+      "property_type": "HOUSE",
+      "min_price": 4500000000,
+      "max_price": 8000000000
+    }
+  },
+  {
+    "scenario_id": "REC_06",
+    "description": "Căn hộ tầm trung Tân Phú - Quận 11 tầm 3 - 4 tỷ",
+    "history": [
+      { "listing_id": "1056c9a6-d4b5-4cb3-a01f-33f43389ceb2", "action_type": "SAVE", "property_type": "APARTMENT", "price": 3600000000 }
+    ],
+    "expected_criteria": {
+      "property_type": "APARTMENT",
+      "min_price": 2500000000,
+      "max_price": 4500000000
+    }
+  },
+  {
+    "scenario_id": "REC_07",
+    "description": "Tìm nhà mặt tiền kinh doanh Bình Tân, Tân Phú 6-10 tỷ",
+    "history": [
+      { "listing_id": "7a38aa03-e9fe-4091-8202-0ee1b743260d", "action_type": "SAVE", "property_type": "HOUSE", "price": 6000000000 },
+      { "listing_id": "9535bf3c-37ef-4a73-8405-314b7d8ba0e9", "action_type": "VIEW", "property_type": "HOUSE", "price": 10500000000 }
+    ],
+    "expected_criteria": {
+      "property_type": "HOUSE",
+      "min_price": 5000000000,
+      "max_price": 12000000000
+    }
+  },
+  {
+    "scenario_id": "REC_08",
+    "description": "Khách thích căn hộ cao cấp ven sông Sài Gòn",
+    "history": [
+      { "listing_id": "38657044-1b2a-4205-bd51-b85011ae019f", "action_type": "SAVE", "property_type": "APARTMENT", "price": 5200000000 }
+    ],
+    "expected_criteria": {
+      "property_type": "APARTMENT",
+      "min_price": 4000000000,
+      "max_price": 8000000000
+    }
+  },
+  {
+    "scenario_id": "REC_09",
+    "description": "Khách tìm nhà phố trung tâm Q1, Q3, Q10 4-8 tỷ",
+    "history": [
+      { "listing_id": "02f1081b-ccb3-49c5-8a41-e345649b851a", "action_type": "VIEW", "property_type": "HOUSE", "price": 4500000000 },
+      { "listing_id": "c3c0cfab-e3f3-4210-aa6f-3d705c6e7068", "action_type": "SAVE", "property_type": "HOUSE", "price": 7800000000 }
+    ],
+    "expected_criteria": {
+      "property_type": "HOUSE",
+      "min_price": 3800000000,
+      "max_price": 9000000000
+    }
+  },
+  {
+    "scenario_id": "REC_10",
+    "description": "Người quan tâm nhà gấp giảm giá Tân Bình, Tân Phú 6-7 tỷ",
+    "history": [
+      { "listing_id": "87e2e3c6-fc4b-4e50-8f6a-d0e970fb8fe8", "action_type": "SAVE", "property_type": "HOUSE", "price": 6750000000 },
+      { "listing_id": "d2c095da-fe69-49c6-baa7-94f1dc101469", "action_type": "CLICK", "property_type": "HOUSE", "price": 6800000000 }
+    ],
+    "expected_criteria": {
+      "property_type": "HOUSE",
+      "min_price": 5000000000,
+      "max_price": 8500000000
+    }
+  },
+  {
+    "scenario_id": "REC_11",
+    "description": "Căn hộ Masteri Thảo Điền gần tuyến Metro số 1",
+    "history": [
+      { "listing_id": "c2799e89-eaf3-4bc3-b043-4199474e9bae", "action_type": "SAVE", "property_type": "APARTMENT", "price": 3650000000 }
+    ],
+    "expected_criteria": {
+      "property_type": "APARTMENT",
+      "min_price": 3000000000,
+      "max_price": 5500000000
+    }
+  },
+  {
+    "scenario_id": "REC_12",
+    "description": "Căn hộ nhỏ Phú Nhuận view hồ bơi 2-3 tỷ",
+    "history": [
+      { "listing_id": "135becc0-e241-4ed6-a6b8-d7b61482347d", "action_type": "SAVE", "property_type": "APARTMENT", "price": 2250000000 }
+    ],
+    "expected_criteria": {
+      "property_type": "APARTMENT",
+      "min_price": 1800000000,
+      "max_price": 3500000000
+    }
+  },
+  {
+    "scenario_id": "REC_13",
+    "description": "Tìm nhà nhiều phòng ngủ (4PN) Phú Nhuận",
+    "history": [
+      { "listing_id": "7a32d58f-e57b-4564-913b-aefdb047d681", "action_type": "SAVE", "property_type": "HOUSE", "price": 7500000000 }
+    ],
+    "expected_criteria": {
+      "property_type": "HOUSE",
+      "min_price": 5500000000,
+      "max_price": 9500000000
+    }
+  },
+  {
+    "scenario_id": "REC_14",
+    "description": "Nhà đất thanh lý ngân hàng giá tốt Gò Vấp",
+    "history": [
+      { "listing_id": "6c280a8b-4ab7-454a-a852-e9df843c9000", "action_type": "SAVE", "property_type": "HOUSE", "price": 6556113200 }
+    ],
+    "expected_criteria": {
+      "property_type": "HOUSE",
+      "min_price": 5000000000,
+      "max_price": 8500000000
+    }
+  },
+  {
+    "scenario_id": "REC_15",
+    "description": "Căn hộ Studio Quận 1 gần Chợ Bến Thành",
+    "history": [
+      { "listing_id": "724bab75-da0f-4ce1-8cd0-3494dfd55ea8", "action_type": "SAVE", "property_type": "APARTMENT", "price": 2950000000 }
+    ],
+    "expected_criteria": {
+      "property_type": "APARTMENT",
+      "min_price": 2000000000,
+      "max_price": 4500000000
+    }
+  }
+]

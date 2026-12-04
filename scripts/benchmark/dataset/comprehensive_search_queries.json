@@ -1,0 +1,386 @@
+[
+  {
+    "id": "TYPO-01",
+    "category": "TYPO_AND_TELEX",
+    "query": "chugn cư 2pn q7",
+    "description": "Lỗi gõ phím đảo chữ 'chugn cư' và viết tắt 'q7'",
+    "expected_intent": { "property_type": "APARTMENT", "bedrooms": 2, "district": "Quận 7" },
+    "expected_keywords": ["quận 7", "2pn", "căn hộ", "chung cư"]
+  },
+  {
+    "id": "TYPO-02",
+    "category": "TYPO_AND_TELEX",
+    "query": "nha pho go vap duoi 6 ty",
+    "description": "Tiếng Việt không dấu hoàn toàn trên mobile 'nha pho go vap duoi 6 ty'",
+    "expected_intent": { "property_type": "HOUSE", "district": "Gò Vấp", "max_price": 6000000000 },
+    "expected_keywords": ["gò vấp", "nhà"]
+  },
+  {
+    "id": "TYPO-03",
+    "category": "TYPO_AND_TELEX",
+    "query": "cawn họ view soong bthanh",
+    "description": "Lỗi dính phím Telex 'cawn họ', 'soong', và viết tắt 'bthanh'",
+    "expected_intent": { "property_type": "APARTMENT", "district": "Bình Thạnh" },
+    "expected_keywords": ["bình thạnh", "sông", "view"]
+  },
+  {
+    "id": "TYPO-04",
+    "category": "TYPO_AND_TELEX",
+    "query": "biet thu thao dien q2",
+    "description": "Không dấu 'biet thu thao dien q2'",
+    "expected_intent": { "property_type": "VILLA", "district": "Quận 2" },
+    "expected_keywords": ["thảo điền", "biệt thự"]
+  },
+  {
+    "id": "TYPO-05",
+    "category": "TYPO_AND_TELEX",
+    "query": "can ho 3 phong ngur quan 10",
+    "description": "Lỗi gõ phím 'ngur' thừa chữ r tiếng Việt Telex",
+    "expected_intent": { "property_type": "APARTMENT", "bedrooms": 3, "district": "Quận 10" },
+    "expected_keywords": ["quận 10", "3 phòng ngủ"]
+  },
+  {
+    "id": "TYPO-06",
+    "category": "TYPO_AND_TELEX",
+    "query": "nhà hèm xe hoi tan binh",
+    "description": "Sai chính tả 'hèm' thay vì 'hẻm' và không dấu 'tan binh'",
+    "expected_intent": { "property_type": "HOUSE", "district": "Tân Bình" },
+    "expected_keywords": ["tân bình", "hẻm"]
+  },
+  {
+    "id": "TYPO-07",
+    "category": "TYPO_AND_TELEX",
+    "query": "dat nen hoc mon gia re",
+    "description": "Không dấu tìm đất nền 'dat nen hoc mon gia re'",
+    "expected_intent": { "property_type": "LAND", "district": "Hóc Môn" },
+    "expected_keywords": ["hóc môn", "đất"]
+  },
+  {
+    "id": "TYPO-08",
+    "category": "TYPO_AND_TELEX",
+    "query": "chcc masteri q.2",
+    "description": "Viết tắt 'chcc' (chung cư cao cấp) và 'q.2'",
+    "expected_intent": { "property_type": "APARTMENT", "district": "Quận 2" },
+    "expected_keywords": ["masteri", "quận 2"]
+  },
+  {
+    "id": "SLANG-01",
+    "category": "SLANG_AND_JARGON",
+    "query": "nhà phố gò vấp tầm 6 tỏi",
+    "description": "Dùng tiếng lóng 'tỏi' thay cho 'tỷ VNĐ'",
+    "expected_intent": { "property_type": "HOUSE", "district": "Gò Vấp", "target_price": 6000000000 },
+    "expected_keywords": ["gò vấp"]
+  },
+  {
+    "id": "SLANG-02",
+    "category": "SLANG_AND_JARGON",
+    "query": "chung cư 2pn q7 dưới 4 tỏi rưỡi",
+    "description": "Dùng tiếng lóng '4 tỏi rưỡi' (4.5 tỷ) và 'q7'",
+    "expected_intent": { "property_type": "APARTMENT", "bedrooms": 2, "district": "Quận 7", "max_price": 4500000000 },
+    "expected_keywords": ["quận 7"]
+  },
+  {
+    "id": "SLANG-03",
+    "category": "SLANG_AND_JARGON",
+    "query": "nhà hxh bình thạnh chính chủ shr",
+    "description": "Dùng viết tắt BĐS: HXH (hẻm xe hơi) và SHR (sổ hồng riêng)",
+    "expected_intent": { "property_type": "HOUSE", "district": "Bình Thạnh" },
+    "expected_keywords": ["bình thạnh", "hẻm", "sổ hồng"]
+  },
+  {
+    "id": "SLANG-04",
+    "category": "SLANG_AND_JARGON",
+    "query": "nhà nát bình thạnh tiện xây mới",
+    "description": "Thuật ngữ 'nhà nát', 'tiện xây mới' của dân đầu tư",
+    "expected_intent": { "property_type": "HOUSE", "district": "Bình Thạnh" },
+    "expected_keywords": ["bình thạnh", "xây mới"]
+  },
+  {
+    "id": "SLANG-05",
+    "category": "SLANG_AND_JARGON",
+    "query": "căn hộ landmark 81 tầng cao view sông xịn xò",
+    "description": "Văn nói 'xịn xò', địa danh Landmark 81, view sông",
+    "expected_intent": { "property_type": "APARTMENT" },
+    "expected_keywords": ["landmark", "view sông"]
+  },
+  {
+    "id": "SLANG-06",
+    "category": "SLANG_AND_JARGON",
+    "query": "nhà nở hậu tài lộc quận 5",
+    "description": "Thuật ngữ phong thủy BĐS 'nở hậu'",
+    "expected_intent": { "property_type": "HOUSE", "district": "Quận 5" },
+    "expected_keywords": ["quận 5", "nở hậu"]
+  },
+  {
+    "id": "SLANG-07",
+    "category": "SLANG_AND_JARGON",
+    "query": "căn hộ đầu 3 quận 9 gần fpt",
+    "description": "Thuật ngữ giá 'đầu 3' (khoảng 3.x tỷ)",
+    "expected_intent": { "property_type": "APARTMENT", "district": "Quận 9" },
+    "expected_keywords": ["quận 9"]
+  },
+  {
+    "id": "SLANG-08",
+    "category": "SLANG_AND_JARGON",
+    "query": "nhà hxt quận 11 tiện mở văn phòng",
+    "description": "Viết tắt HXT (hẻm xe tải)",
+    "expected_intent": { "property_type": "HOUSE", "district": "Quận 11" },
+    "expected_keywords": ["quận 11", "hẻm"]
+  },
+  {
+    "id": "MULTI-01",
+    "category": "MULTI_CRITERIA_COMPLEX",
+    "query": "chung cư 2 phòng ngủ quận 2 từ 3.5 đến 4.5 tỷ",
+    "description": "Đa tiêu chí: Loại nhà + Số PN + Khoảng giá min-max + Quận",
+    "expected_intent": { "property_type": "APARTMENT", "bedrooms": 2, "district": "Quận 2", "min_price": 3500000000, "max_price": 4500000000 },
+    "expected_keywords": ["quận 2", "2 phòng ngủ"]
+  },
+  {
+    "id": "MULTI-02",
+    "category": "MULTI_CRITERIA_COMPLEX",
+    "query": "nhà phố 3pn gò vấp dưới 7 tỷ có sổ hồng",
+    "description": "Đa tiêu chí: Nhà phố + 3PN + Gò Vấp + dưới 7 tỷ + Sổ hồng",
+    "expected_intent": { "property_type": "HOUSE", "bedrooms": 3, "district": "Gò Vấp", "max_price": 7000000000 },
+    "expected_keywords": ["gò vấp", "sổ hồng"]
+  },
+  {
+    "id": "MULTI-03",
+    "category": "MULTI_CRITERIA_COMPLEX",
+    "query": "studio 1 phòng ngủ quận 4 dưới 2.5 tỷ",
+    "description": "Đa tiêu chí: Studio/1PN + Quận 4 + ngân sách nhỏ < 2.5 tỷ",
+    "expected_intent": { "property_type": "APARTMENT", "bedrooms": 1, "district": "Quận 4", "max_price": 2500000000 },
+    "expected_keywords": ["quận 4"]
+  },
+  {
+    "id": "MULTI-04",
+    "category": "MULTI_CRITERIA_COMPLEX",
+    "query": "biệt thự 4 phòng ngủ quận 7 trên 15 tỷ",
+    "description": "Đa tiêu chí: Biệt thự + 4PN + Quận 7 + giá trên 15 tỷ",
+    "expected_intent": { "property_type": "VILLA", "bedrooms": 4, "district": "Quận 7", "min_price": 15000000000 },
+    "expected_keywords": ["quận 7", "biệt thự"]
+  },
+  {
+    "id": "MULTI-05",
+    "category": "MULTI_CRITERIA_COMPLEX",
+    "query": "căn hộ 3pn quận 10 tầm 6 tỷ gần trường đại học",
+    "description": "Đa tiêu chí: Căn hộ + 3PN + Quận 10 + ~6 tỷ + tiện ích trường học",
+    "expected_intent": { "property_type": "APARTMENT", "bedrooms": 3, "district": "Quận 10", "poi_intent": "SCHOOL" },
+    "expected_keywords": ["quận 10"]
+  },
+  {
+    "id": "MULTI-06",
+    "category": "MULTI_CRITERIA_COMPLEX",
+    "query": "nhà mặt tiền kinh doanh quận 5 từ 10 đến 18 tỷ",
+    "description": "Đa tiêu chí: Mặt tiền kinh doanh + Quận 5 + khoảng giá lớn",
+    "expected_intent": { "property_type": "HOUSE", "district": "Quận 5", "min_price": 10000000000, "max_price": 18000000000 },
+    "expected_keywords": ["quận 5", "mặt tiền"]
+  },
+  {
+    "id": "POI-01",
+    "category": "POI_AND_LANDMARK",
+    "query": "nhà gần bệnh viện chợ rẫy",
+    "description": "Tìm BĐS quanh bệnh viện Chợ Rẫy (Quận 5)",
+    "expected_intent": { "poi_intent": "HOSPITAL" },
+    "expected_keywords": ["chợ rẫy", "quận 5"]
+  },
+  {
+    "id": "POI-02",
+    "category": "POI_AND_LANDMARK",
+    "query": "chung cư gần trường đại học bách khoa",
+    "description": "Tìm căn hộ quanh ĐH Bách Khoa (Quận 10)",
+    "expected_intent": { "property_type": "APARTMENT", "poi_intent": "SCHOOL" },
+    "expected_keywords": ["bách khoa", "lý thường kiệt", "quận 10"]
+  },
+  {
+    "id": "POI-03",
+    "category": "POI_AND_LANDMARK",
+    "query": "nhà gần chợ bến thành quận 1",
+    "description": "Tìm BĐS gần chợ Bến Thành trung tâm Quận 1",
+    "expected_intent": { "district": "Quận 1", "poi_intent": "MARKET" },
+    "expected_keywords": ["quận 1", "bến thành"]
+  },
+  {
+    "id": "POI-04",
+    "category": "POI_AND_LANDMARK",
+    "query": "căn hộ gần ga metro bến thành suối tiên",
+    "description": "Tìm căn hộ dọc tuyến Metro số 1",
+    "expected_intent": { "property_type": "APARTMENT" },
+    "expected_keywords": ["metro", "thủ đức", "quận 2"]
+  },
+  {
+    "id": "POI-05",
+    "category": "POI_AND_LANDMARK",
+    "query": "nhà phố gần công viên gia định gò vấp",
+    "description": "Tìm nhà gần công viên Gia Định",
+    "expected_intent": { "property_type": "HOUSE", "district": "Gò Vấp" },
+    "expected_keywords": ["gia định", "gò vấp"]
+  },
+  {
+    "id": "POI-06",
+    "category": "POI_AND_LANDMARK",
+    "query": "căn hộ gần rmit quận 7",
+    "description": "Tìm căn hộ gần trường ĐH Quốc tế RMIT",
+    "expected_intent": { "property_type": "APARTMENT", "district": "Quận 7", "poi_intent": "SCHOOL" },
+    "expected_keywords": ["quận 7", "rmit"]
+  },
+  {
+    "id": "POI-07",
+    "category": "POI_AND_LANDMARK",
+    "query": "nhà gần sân bay tân sơn nhất",
+    "description": "Tìm nhà gần sân bay Tân Sơn Nhất (Tân Bình)",
+    "expected_intent": { "property_type": "HOUSE" },
+    "expected_keywords": ["tân bình", "sân bay"]
+  },
+  {
+    "id": "POI-08",
+    "category": "POI_AND_LANDMARK",
+    "query": "chung cư gần vincom plaza phan văn trị",
+    "description": "Tìm chung cư gần TTTM Vincom Phan Văn Trị Gò Vấp",
+    "expected_intent": { "property_type": "APARTMENT", "poi_intent": "MALL" },
+    "expected_keywords": ["gò vấp", "phan văn trị"]
+  },
+  {
+    "id": "NEG-01",
+    "category": "NEGATIVE_CONSTRAINTS",
+    "query": "tìm nhà đất bình chánh đừng lấy chung cư",
+    "description": "Truy vấn phủ định: 'đừng lấy chung cư'",
+    "expected_intent": { "excluded_property_type": "APARTMENT", "district": "Bình Chánh" },
+    "expected_keywords": ["bình chánh"]
+  },
+  {
+    "id": "NEG-02",
+    "category": "NEGATIVE_CONSTRAINTS",
+    "query": "chỗ ở quận 7 không lấy nhà phố chỉ tìm căn hộ",
+    "description": "Truy vấn phủ định 'không lấy nhà phố' và khẳng định 'căn hộ'",
+    "expected_intent": { "property_type": "APARTMENT", "excluded_property_type": "HOUSE", "district": "Quận 7" },
+    "expected_keywords": ["quận 7"]
+  },
+  {
+    "id": "NEG-03",
+    "category": "NEGATIVE_CONSTRAINTS",
+    "query": "mua đất củ chi né chung cư",
+    "description": "Truy vấn phủ định dùng từ lóng 'né chung cư'",
+    "expected_intent": { "property_type": "LAND", "excluded_property_type": "APARTMENT", "district": "Củ Chi" },
+    "expected_keywords": ["củ chi", "đất"]
+  },
+  {
+    "id": "NEG-04",
+    "category": "NEGATIVE_CONSTRAINTS",
+    "query": "nhà phố tân bình trừ chung cư",
+    "description": "Truy vấn phủ định 'trừ chung cư'",
+    "expected_intent": { "property_type": "HOUSE", "excluded_property_type": "APARTMENT", "district": "Tân Bình" },
+    "expected_keywords": ["tân bình"]
+  },
+  {
+    "id": "SEM-01",
+    "category": "SEMANTIC_LIFESTYLE",
+    "query": "khu vực yên tĩnh nhiều cây xanh cho người lớn tuổi",
+    "description": "Truy vấn trừu tượng phong cách sống: yên tĩnh, cây xanh, dưỡng già",
+    "expected_intent": {},
+    "expected_keywords": ["yên tĩnh", "cây xanh", "công viên", "biệt thự"]
+  },
+  {
+    "id": "SEM-02",
+    "category": "SEMANTIC_LIFESTYLE",
+    "query": "căn hộ hiện đại tiện đi làm quận 1 cho vợ chồng trẻ",
+    "description": "Truy vấn phong cách sống: vợ chồng trẻ, tiện đi làm Q1",
+    "expected_intent": { "property_type": "APARTMENT" },
+    "expected_keywords": ["căn hộ", "quận 1", "bình thạnh", "quận 4"]
+  },
+  {
+    "id": "SEM-03",
+    "category": "SEMANTIC_LIFESTYLE",
+    "query": "nhà rộng có sân vườn để nuôi thú cưng",
+    "description": "Truy vấn đặc điểm lối sống: sân vườn, nuôi thú cưng",
+    "expected_intent": { "property_type": "HOUSE" },
+    "expected_keywords": ["sân vườn", "nhà"]
+  },
+  {
+    "id": "SEM-04",
+    "category": "SEMANTIC_LIFESTYLE",
+    "query": "nhà nhiều phòng tiện làm căn hộ dịch vụ chdv cho thuê",
+    "description": "Truy vấn dòng tiền đầu tư: làm CHDV",
+    "expected_intent": { "property_type": "HOUSE" },
+    "expected_keywords": ["cho thuê", "căn hộ dịch vụ", "phòng"]
+  },
+  {
+    "id": "SEM-05",
+    "category": "SEMANTIC_LIFESTYLE",
+    "query": "căn hộ view sông thoáng mát đón gió tự nhiên",
+    "description": "Truy vấn ngữ nghĩa vi khí hậu: view sông đón gió",
+    "expected_intent": { "property_type": "APARTMENT" },
+    "expected_keywords": ["view sông", "sông"]
+  },
+  {
+    "id": "SEM-06",
+    "category": "SEMANTIC_LIFESTYLE",
+    "query": "khu dân cư an ninh bảo vệ 24/7",
+    "description": "Truy vấn an ninh compound",
+    "expected_intent": {},
+    "expected_keywords": ["an ninh", "bảo vệ"]
+  },
+  {
+    "id": "EDGE-01",
+    "category": "EDGE_CASES_OOD",
+    "query": "q1",
+    "description": "Truy vấn siêu ngắn 1 token: 'q1'",
+    "expected_intent": { "district": "Quận 1" },
+    "expected_keywords": ["quận 1"]
+  },
+  {
+    "id": "EDGE-02",
+    "category": "EDGE_CASES_OOD",
+    "query": "3pn",
+    "description": "Truy vấn siêu ngắn 1 token: '3pn'",
+    "expected_intent": { "bedrooms": 3 },
+    "expected_keywords": ["3 phòng ngủ", "3pn"]
+  },
+  {
+    "id": "EDGE-03",
+    "category": "EDGE_CASES_OOD",
+    "query": "5 tỷ",
+    "description": "Truy vấn chỉ có mức giá: '5 tỷ'",
+    "expected_intent": { "target_price": 5000000000 },
+    "expected_keywords": []
+  },
+  {
+    "id": "EDGE-04",
+    "category": "EDGE_CASES_OOD",
+    "query": "vinhomes",
+    "description": "Truy vấn tên thương hiệu dự án: 'vinhomes'",
+    "expected_intent": {},
+    "expected_keywords": ["vinhomes"]
+  },
+  {
+    "id": "EDGE-05",
+    "category": "EDGE_CASES_OOD",
+    "query": "masteri",
+    "description": "Truy vấn tên thương hiệu dự án: 'masteri'",
+    "expected_intent": {},
+    "expected_keywords": ["masteri"]
+  },
+  {
+    "id": "EDGE-06",
+    "category": "EDGE_CASES_OOD",
+    "query": "cần mua nhà giá rẻ",
+    "description": "Truy vấn toàn stopwords thông thường",
+    "expected_intent": { "property_type": "HOUSE" },
+    "expected_keywords": ["nhà"]
+  },
+  {
+    "id": "EDGE-07",
+    "category": "EDGE_CASES_OOD",
+    "query": "bán xe máy sh 150i",
+    "description": "Truy vấn ngoài ngành (Out of Domain) - Không được crash",
+    "expected_intent": {},
+    "expected_keywords": []
+  },
+  {
+    "id": "EDGE-08",
+    "category": "EDGE_CASES_OOD",
+    "query": "thời tiết hôm nay thế nào",
+    "description": "Truy vấn câu hỏi thông thường ngoài ngành - Không được crash",
+    "expected_intent": {},
+    "expected_keywords": []
+  }
+]

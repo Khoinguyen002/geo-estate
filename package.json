@@ -1,0 +1,20 @@
+{
+  "name": "geo-estate",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "seed:all": "./scripts/seed_all.sh",
+    "test:e2e": "turbo run test:e2e",
+    "test:e2e:responsive": "pnpm --filter @geo-estate/e2e test:responsive",
+    "test:e2e:ui": "pnpm --filter @geo-estate/e2e test:ui",
+    "test:e2e:report": "pnpm --filter @geo-estate/e2e test:report"
+  },
+  "devDependencies": {
+    "turbo": "^2.4.4",
+    "typescript": "^5.7.3"
+  },
+  "packageManager": "pnpm@10.6.3"
+}

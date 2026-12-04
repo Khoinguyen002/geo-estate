@@ -1,0 +1,72 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js
+.next/
+out/
+
+# Build & Bundles
+dist/
+build/
+*.tsbuildinfo
+.turbo/
+
+# Environment variables & secrets (keep examples)
+.env
+.env.*
+.env.local
+!.env.example
+!.env.docker
+
+# Python virtual environments & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Uploads & Media (exclude uploaded test assets, keep directory)
+apps/server-core/uploads/*
+!apps/server-core/uploads/.gitkeep
+uploads/*
+!uploads/.gitkeep
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local agent state & graduation/personal docs
+.agents/
+*.docx
+
+# OS & IDE
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+
+# Test coverage & reports
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+test_results/
+blob-report/
+packages/e2e/playwright-report/
+packages/e2e/test-results/

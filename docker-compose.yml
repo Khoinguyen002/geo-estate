@@ -1,0 +1,30 @@
+services:
+  geo-db:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.db
+    container_name: geo-estate-db
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgrespassword
+      POSTGRES_DB: geo_estate
+    ports:
+      - "5433:5432"
+    volumes:
+      - geo_db_data:/var/lib/postgresql/data
+      - ./docker/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+
+  pgweb:
+    image: sosedoff/pgweb
+    container_name: geo-estate-pgweb
+    restart: always
+    ports:
+      - "8081:8081"
+    environment:
+      - DATABASE_URL=postgres://postgres:postgrespassword@geo-db:5432/geo_estate?sslmode=disable
+    depends_on:
+      - geo-db
+
+volumes:
+  geo_db_data:
